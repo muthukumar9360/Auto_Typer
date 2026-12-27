@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+app-src/node_modules/
+
+# Build outputs & installers (too large for Git; publish via GitHub Releases instead)
+release/
+win-unpacked/
+*.exe
+*.blockmap
+builder-debug.yml
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & environment files
+.vscode/
+.idea/
+.env
+.env.*

@@ -1,0 +1,25 @@
+{
+  "name": "auto",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Ultimate Auto Typer",
+  "author": "Autotyper",
+  "type": "commonjs",
+  "main": "electron/main.js",
+  "build": {
+    "appId": "com.autotyper.app",
+    "productName": "Ultimate Auto Typer",
+    "electronVersion": "35.0.0",
+    "directories": {
+      "output": "../release"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}

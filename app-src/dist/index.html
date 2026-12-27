@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ultimate Auto Typer</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-dot"></span>
+          <h1>Ultimate Auto Typer</h1>
+        </div>
+        <span id="status-badge" class="badge badge-ready">Ready</span>
+      </header>
+
+      <main class="editor-section">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <span class="label">Code Input</span>
+            <span id="stats" class="stats">0 lines &middot; 0 chars</span>
+          </div>
+          <div class="toolbar-actions">
+            <button id="paste-btn" type="button" class="btn btn-secondary">Paste</button>
+            <button id="clear-btn" type="button" class="btn btn-secondary">Clear</button>
+          </div>
+        </div>
+        <textarea
+          id="code-input"
+          spellcheck="false"
+          autocomplete="off"
+          autocapitalize="off"
+          placeholder="Paste your Python, C++, Java, or JavaScript code here..."
+        ></textarea>
+      </main>
+
+      <footer class="footer">
+        <p class="hint">
+          Place your cursor in the target editor, then press <kbd>F9</kbd> to start or stop.
+        </p>
+        <button id="action-btn" type="button" class="btn btn-primary">
+          Start Typing (F9)
+        </button>
+      </footer>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>
